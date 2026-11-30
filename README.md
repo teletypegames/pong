@@ -33,6 +33,15 @@ export templates installed, plus `make` and `zip`. `.vscode/tasks.json`
 (copied from godot-tools, not tracked) provides the same targets as
 VS Code tasks.
 
+## Graphics
+
+The sources are indexed `.aseprite` files in `assets_src/` (`ball`,
+`racket`, `playground`; transparent, black and red). Edit them in the
+WarpEngine Toolbox's Paint (or Aseprite/LibreSprite); *WarpEngine: Export
+Sprite* writes `assets/<name>.png` (an indexed PNG the scenes use as a
+texture) and the Godot `SpriteFrames` `assets/<name>.tres` next to it. Do
+not edit the PNGs by hand.
+
 ## CI/CD
 
 Woodpecker builds every push (`.woodpecker.yaml`): version → headless
