@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "c64": {}
+  },
+  "exports": {
+    "assets_src/ball.aseprite": {
+      "path": "assets/ball.png"
+    },
+    "assets_src/playground.aseprite": {
+      "path": "assets/playground.png"
+    },
+    "assets_src/racket.aseprite": {
+      "path": "assets/racket.png"
+    }
+  }
+}
