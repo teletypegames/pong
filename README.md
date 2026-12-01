@@ -47,7 +47,7 @@ not edit the PNGs by hand.
 Woodpecker builds every push (`.woodpecker.yaml`): version → headless
 web export (`barichello/godot-ci` image) → upload via `/build/upload` →
 `/build/publish?platform=godot` on teletypegames.org. The version comes from
-`metadata.json` (non-main branches get a `dev-` prefix). Keep the
+`we.metadata.json` (non-main branches get a `dev-` prefix). Keep the
 `barichello/godot-ci` image tag in sync with the Godot version the
 project is edited with.
 
