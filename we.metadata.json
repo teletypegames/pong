@@ -6,6 +6,6 @@
   "site": "https://git.teletypegames.org/demos/pong",
   "repo": "https://git.teletypegames.org/demos/pong",
   "license": "MIT",
-  "category": "game",
+  "category": "demo",
   "version": "0.1.1"
 }
