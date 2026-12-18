@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "detail": "Imports the project headless (checks it opens)",
+      "type": "warpengine",
+      "target": "build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "web",
+      "detail": "Exports the web build into dist/web",
+      "type": "warpengine",
+      "target": "web"
+    },
+    {
+      "label": "run (Godot)",
+      "detail": "Runs the game in Godot on this computer: needs a local godot, does not run in the dev container",
+      "type": "warpengine",
+      "target": "run",
+      "host": true
+    },
+    {
+      "label": "edit (Godot)",
+      "detail": "Opens the project in the Godot editor on this computer",
+      "type": "shell",
+      "command": "godot -e --path .",
+      "problemMatcher": []
+    },
+    {
+      "label": "dev image",
+      "detail": "Builds the dev container image locally from .devcontainer/Dockerfile",
+      "type": "warpengine",
+      "action": "devImage",
+      "problemMatcher": []
+    },
+    {
+      "label": "play",
+      "detail": "Builds and plays the game in the Play panel (make web)",
+      "type": "warpengine",
+      "action": "play",
+      "problemMatcher": []
+    }
+  ]
+}
